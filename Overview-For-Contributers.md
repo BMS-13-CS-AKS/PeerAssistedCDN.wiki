@@ -30,6 +30,9 @@ Before diving into this area we must have a firm grasp on:
 - [ArrayBuffer Object and views](http://www.javascripture.com/ArrayBuffer)
 - [Blobs](https://developer.mozilla.org/en/docs/Web/API/Blob)
 
+We will also need to design the signaling server.I have laid out the requirements of this server here.
+
+
 ### Displaying the content
 
 I have looked into this area and it seems pretty straightforward to me.Check out the following links to get an idea of how we can approach this:
