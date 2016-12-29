@@ -26,7 +26,7 @@ thor - This guy is the heart of everything.He will create a connection to the si
 
 Before diving into this area we must have a firm grasp on:
 
-- [webRTC](https://github.com/BMS-13-CS-AKS/PeerAssistedCDN/blob/master/site/webRTC.md)
+- [webRTC](https://github.com/BMS-13-CS-AKS/PeerAssistedCDN/wiki/WebRTC)
 - [ArrayBuffer Object and views](http://www.javascripture.com/ArrayBuffer)
 - [Blobs](https://developer.mozilla.org/en/docs/Web/API/Blob)
 
