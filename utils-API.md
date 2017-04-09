@@ -10,15 +10,15 @@ prints `message` in green color
 
 ### `logger.DEBUG(message)`
 
-prints `message` in green color
+prints `message` in blue color
 
 ### `logger.ERROR(message)`
 
-prints `message` in green color
+prints `message` in red color
 
 ### `logger.WARN(message)`
 
-prints `message` in green color
+prints `message` in magenta color
 
 ## random.js
 
