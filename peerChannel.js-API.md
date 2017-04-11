@@ -1,4 +1,4 @@
-### `var pc = new peerChannel(peerName, signal, configuration)`
+### `pc = new peerChannel(peerName, signal, configuration)`
 
 creates a new instance of peer channel object with name `peerName`, signalling information `signal` and additional configuration `configuration`
 
