@@ -18,7 +18,7 @@ calculates the details about the files which includes parameters such as piece l
 
 gets invoked  when files seeding is complete. 
 
-### `tfile.createPiecesArray(value)
+### `tfile.createPiecesArray(value)`
 
 rederives file information assuming file is complete
 
