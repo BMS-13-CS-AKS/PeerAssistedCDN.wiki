@@ -1,4 +1,4 @@
-### `tfile = new thorFile()
+### `tfile = new thorFile()`
 
 creates a new instance of thorfile object
 
